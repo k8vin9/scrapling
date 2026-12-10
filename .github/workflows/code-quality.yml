@@ -36,7 +36,7 @@ concurrency:
 jobs:
   code-quality:
     name: Code Quality Checks
-    runs-on: ubuntu-latest
+    runs-on: runcloud-standard-4
     permissions:
       contents: read
       pull-requests: write  # For PR annotations
